@@ -1,0 +1,6 @@
+false|Medium|study
+false|Medium|ddcds
+false|Low|j j j j
+false|Low|fvsfc
+false|Low|fxc
+false|Low|xc
